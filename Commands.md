@@ -5,7 +5,7 @@
   Writes short information about all the commands.
 * run
   
-  Generates random forest according to current configuration and data provided. Then it writes out the results: confusion matrix with accuracy for both, training and test data.
+  Generates random forest according to the current configuration and data provided. Then it writes out the results: confusion matrix with accuracy for both, training and test data.
 * showdata
   
   Writes out the training and test data to the console window
