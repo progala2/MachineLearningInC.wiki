@@ -13,7 +13,7 @@
   
   Lists out all the possible options you can configure for the next run of the algorithm. [Here](https://github.com/progala2/MachineLearningInC/wiki/Configs) is the detailed description of them.
 
-  You change option by writing as follow: 
+  You change an option by writing as follow: 
   ```
   option=optionValue
   ```
