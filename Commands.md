@@ -18,7 +18,7 @@
   option=optionValue
   ```
 
-  to exit you press Ctrl + z and hit the enter twice.
+  to exit you press *Ctrl + z* and hit the *enter* twice.
 * save
   
   You will be prompt to give a path with the test name. If random forest were generated there will be created 4 files:
