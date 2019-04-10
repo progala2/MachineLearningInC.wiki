@@ -18,4 +18,4 @@ Bp /= S = 0.(27)
 
 Cp /= S = 0.(55)
 
-If this was the binary voting system the C class will be selected from this tree. In this scenario, we sum up the probabilities of all the trees and the class with the highest score will be set for the element under classification. 
+If it was the binary voting system the C class will be selected from this tree. In this scenario, we sum up the probabilities of all the trees and the class with the highest score will be set for the element under classification. 
