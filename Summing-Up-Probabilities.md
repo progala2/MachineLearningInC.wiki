@@ -1,6 +1,6 @@
 # Summing Up Probabilities
 
-Let's have 30 elements of class A, 20 of class B and 10 od class C.
+Let's have 30 elements of class A, 20 of B and 10 of C.
 
 If in a generated tree an element under classification ends up in a leaf that have following numbers of elements: (A: 10, B: 10, C: 10) then the probability for all the classes will be calculated as follow:
 
