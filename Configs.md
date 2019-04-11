@@ -76,7 +76,7 @@
 
 ### VotingType 
 
-* if set to 0, we sum up the probabilities from the leaves of each tree that where choose during classification of a element. More about summing up probabilities [here] (https://github.com/progala2/MachineLearningInC/wiki/Summing-Up-Probabilities)
+* if set to 0, we sum up the probabilities from the leaves of each tree that where choose during classification of a element. More about summing up probabilities [here](https://github.com/progala2/MachineLearningInC/wiki/Summing-Up-Probabilities)
 * if set to 1, we take 1 point for the most common class in leaf, and 0 for the others, and then we sum up all the points from the all trees. A class with the most points will be set for a currently classifying element. 
 * Not obligatory in the configuration file.
 * Can be set to 0 (summing) or to 1(voting).
