@@ -82,6 +82,15 @@
 * Can be set to 0 (summing) or to 1(voting).
 * Can be changed for every *run* command.
 
+### CvType (Cross-Validation Type)
+
+* if set to 0 it is off.
+* if set to 1 it will make the LOO Cross-Validation for training data.
+* if set between 2 or 10 inclusively it will make the k-fold Cross-Validation for training data
+* Be aware that during a Cross-Validation run, data order is changed from the original order.
+* Not obligatory in the configuration file.
+* Can be changed for every *run* command.
+
 ## Default values
 
 Default values can be found [here](https://github.com/progala2/MachineLearningInC/blob/master/RandomTreeLib/RtConfigs.h)
